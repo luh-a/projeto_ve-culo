@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> IPVA veículo </title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script_veiculo.js" defer></script>
+    <script src="script_calculo.js" defer></script>
+
+</head>
+<body>
+    <div id="geral">
+
+        <h1> Formulário para cálculo de IPVA e Seguro</h1>
+
+        <h3> Preencha as informações abaixo: </h3>
+            <br>
+            <br>
+
+        <form id="formulario-cadVeiculo">
+            <label for="marca"> Marca: </label>
+            <input type="text" id="marca" name="marca">
+
+            <label for="anoFab"> Ano de fabricação: </label>
+            <input type="text" id="anoFab" name="anoFab">
+                <br>
+                <br>
+
+            <label for="modelo"> Modelo: </label>
+            <input type="text" id="modelo" name="modelo">
+
+            <label for="placa"> Placa do veículo: </label>
+            <input type="text" id="placa" name="placa">
+                <br>
+                <br>
+
+            <label for="ipva"> Valor IPVA: </label>
+            <input type="text" id="ipva" name="ipva">
+
+            <label for="valorMerc"> Valor de mercado: </label>
+            <input type="text" id="valorMerc" name="valorMerc">            
+                <br>
+                <br>
+
+            <label for="combustivel"> Tipo de combustível usado: </label>
+            
+            <input type="radio" id="gasolina" name="gasolina">
+            <label for="gasolina"> Gasolina </label>
+
+            <input type="radio" id="etanol" name="etanol">
+            <label for="etanol"> Etanol </label>
+
+            <input type="radio" id="hibrido" name="hibrido">
+            <label for="hibrido"> Híbrido </label>
+
+            <input type="radio" id="biocombustivel" name="biocombustivel">
+            <label for="biocombustivel"> Biocombustével </label>
+
+            <input type="radio" id="eletrico" name="eletrico">
+            <label for="eletrico"> Elétrico </label>
+                <br>
+                <br>
+
+            <button type="submit" name="submit" id="submit"> Calcular </button>
+            <button type="reset" name="reset" id="reset"> Limpar </button>
+
+        </form>
+
+        <div id="divResultado">
+            
+        </div>
+
+    </div>
+
+</body>
+</html>
