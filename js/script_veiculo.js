@@ -18,4 +18,9 @@ formVeiculo.addEventListener('submit', function(event){
     const combustivel = document.querySelector('input[name=combustivel]:checked').value;
 
     console.log(marca, anoFab, valorMerc, combustivel)
+
+    //chamando a função
+    const resultado = calculoValores(Number(valorMerc), Number(anoFab), combustivel);
+
+    console.log(resultado);
 })
